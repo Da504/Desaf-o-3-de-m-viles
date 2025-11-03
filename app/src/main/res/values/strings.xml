@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AprendeApp</string>
+    <string name="welcome_message">¡Bienvenido a AprendeApp!</string>
+    <string name="login">Login</string>
+    <string name="register">Registro</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="confirm_password_hint">Confirmar contraseña</string>
+    <string name="add_resource">Agregar Recurso</string>
+    <string name="edit_resource">Editar Recurso</string>
+    <string name="delete_resource">Eliminar Recurso</string>
+    <string name="resource_title">Título</string>
+    <string name="resource_description">Descripción</string>
+    <string name="resource_type">Tipo</string>
+    <string name="resource_link">Enlace</string>
+    <string name="resource_image">Imagen URL</string>
+</resources>
