@@ -15,7 +15,7 @@
 
 ---
 
-## 🔐 Credenciales para probar la app
+## 🔐 usuario para probar la app
 
 - **Usuario:** `admin@aprende.com`  
 - **Contraseña:** `Admin@123`
